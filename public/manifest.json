@@ -1,0 +1,15 @@
+{
+  "short_name": "Olive HELPER",
+  "name": "Olive's HELPER - 올리브 블로그 디렉터",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#3D5A3C",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1155/1155243.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
